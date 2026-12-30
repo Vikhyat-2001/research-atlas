@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Research Atlas | Explore disease pathways, genes, drugs and clinical trials</title>
+<meta name="description" content="Explore 36 disease records, shared genes, drug targets and biological pathways. Track recent trial registrations, medicine updates and publications.">
+<link rel="canonical" href="https://vikhyat-2001.github.io/research-atlas/"><meta property="og:title" content="Research Atlas · Disease and drug research"><meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f39;font:14px system-ui;background:#f6f9f9}header,nav,footer,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{background:#102e38;color:white;padding:17px 3%}header b{font-size:22px;letter-spacing:-1px}header span{color:#addbd7}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d3dedf;border-radius:9px;padding:9px 13px}button{cursor:pointer}button:hover,a:hover{border-color:#147c78;background:#edfafa}button:disabled{opacity:.45}header button{margin-left:auto;color:#173e46;background:#bbf4df}nav{padding:14px 3%;background:white;border-bottom:1px solid #dde6e7}#search{position:relative;flex:1;min-width:220px}input{width:100%}#hits{position:absolute;z-index:5;top:42px;width:100%;max-height:55vh;overflow:auto;background:white;box-shadow:0 9px 25px #1233}#hits button{display:block;width:100%;text-align:left;border-radius:0}main{display:grid;grid-template-columns:1fr 315px;min-height:640px;height:calc(100vh - 193px)}aside{background:white;border-left:1px solid #dae3e4;padding:22px;overflow:auto}section{background:radial-gradient(#d6e2e4 .85px,transparent 1px) 0 0/18px 18px;display:flex;flex-direction:column;min-width:0}.row,footer{padding:16px 3%}footer{border-top:1px solid #dae3e4;background:white}small,.muted,footer{color:#536f79;font-size:12px}h2{font-size:22px;line-height:1.25;margin:12px 0;overflow-wrap:anywhere}h3{font-size:14px;margin:22px 0 10px}a{color:#00776b}p{line-height:1.55}#map{position:relative;flex:1}svg{position:absolute;width:100%;height:100%}.node{position:absolute;transform:translate(-50%,-50%);width:26%;max-width:235px;box-shadow:0 3px 6px #183f4910;border-left:4px solid var(--c);text-align:left;padding:9px 12px}.node b,.item b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.node small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}.center{background:#143940;color:white;padding:18px 12px;box-shadow:0 0 0 6px #14696417}.center small{color:#b6e7df}.center:hover{background:#143940}.item{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #edf1f1;border-radius:0;padding:10px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px}#pager{justify-content:center}#legend{margin-left:auto;display:flex;gap:13px;flex-wrap:wrap}#filter{max-width:165px}#total{margin-left:auto}#meta{font:12px monospace;color:#536f79}#source{display:inline-block;margin-top:12px}
+@media(max-width:850px){main{display:block;height:auto}section{min-height:660px}aside{border-top:1px solid #ddd}.node{font-size:12px;width:30%;padding:7px}.node small{font-size:10px}#total{display:none}#search{order:5;flex-basis:100%}header span{font-size:12px}header button{font-size:12px}#legend{margin:0}}
+#areasbar{display:flex;gap:8px;flex-wrap:wrap;padding:10px 3%;background:#e7efef}#areasbar button{border-radius:24px;padding:7px 14px}#areasbar .active{background:#12645e;color:white}main{grid-template-columns:minmax(0,1fr) 380px;height:calc(100vh - 228px)}aside{padding:20px 24px}aside p{font-size:13px}aside a{line-height:1.5}summary{cursor:pointer;color:#08675e;font-weight:600}.paper{display:block;font-size:13px;margin:10px 0}.note{padding:10px;background:#eef5f5;border-radius:8px}.node{font-size:13px}#hits{max-height:45vh}h2{margin:7px 0}#source{margin:6px 0}#filter{max-width:130px}#legend{font-size:12px}#detail{overflow-wrap:anywhere}@media(max-width:980px){main{display:block;height:auto}section{min-height:680px}.node{font-size:12px}}@media(max-width:520px){#areasbar button{font-size:12px;padding:6px 8px}}[hidden]{display:none!important}main{height:auto;min-height:620px;align-items:start}section{padding:22px 4% 35px;min-height:620px}aside{position:sticky;top:0;max-height:100vh;min-height:580px}#crumb{color:#607982;margin-bottom:32px}#crumb button,.record div button,#general{background:none;border:none;padding:4px;color:#08736c;font-weight:600}#crumb button:hover,.record div button:hover,#general:hover{text-decoration:underline}#tree{text-align:center}.hub{display:inline-block;background:#153c44;color:white;padding:16px 30px;font-size:20px;border-radius:12px;font-weight:600;max-width:100%;overflow-wrap:anywhere}.fork,#branches{display:grid;grid-template-columns:repeat(var(--num),minmax(0,1fr));position:relative;padding-top:50px}.fork:before,#branches:not(:empty):before{content:'';position:absolute;left:50%;height:25px;border-left:2px solid #89afa9;top:0}.fork button,#branches button{position:relative;margin:0 5px;padding:22px 6px;box-shadow:0 3px 8px #102e3809}.fork button:before,#branches button:before{content:'';position:absolute;left:50%;top:-26px;height:26px;border-left:2px solid #89afa9}.fork:after,#branches:not(:empty):after{content:'';position:absolute;left:calc(50% / var(--num));right:calc(50% / var(--num));top:24px;border-top:2px solid #89afa9}.fork b,.fork small,.fork span,#branches b,.result small{display:block}.fork b{font-size:16px}.fork small{margin:12px 0}.fork span{color:#00756c;font-weight:600}#general{margin-top:42px}#intro{text-align:center;color:#52676e}#branches:empty{display:none}#branches button{padding:13px 3px}#branches b{font-size:20px;margin-top:6px}.chosen{border-color:var(--c);background:#e9f6f3}#map{flex:auto;margin-top:12px}.record{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:14px;background:white;padding:9px 14px;border-bottom:1px solid #dae5e6;overflow-wrap:anywhere}.record div{font-size:12px;color:#4a626c}.result{text-align:left;border-left:4px solid var(--c);overflow-wrap:anywhere}.result small{margin-top:4px}#areasbar button.active{color:white}#areasbar button.active:hover{background:#105a55}#pager{position:sticky;bottom:0;background:#f6f9f9} @media(max-width:1050px){main{display:block}aside{min-height:0;max-height:none}section{min-height:0}}@media(max-width:720px){.fork,#branches{grid-template-columns:1fr 1fr;gap:10px;padding-top:20px}.fork:before,.fork:after,.fork button:before,#branches:before,#branches:after,#branches button:before{display:none}.record{grid-template-columns:1fr}.fork button,#branches button{margin:0}.fork b{font-size:14px}}
+#areasbar button small{color:inherit;opacity:.78;margin-left:3px}#areasbar{gap:6px}#areasbar button{font-size:13px;padding:7px 11px}.more{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0}.more button{font-size:13px;color:#12645e;border-color:#89afa9}.more button.on{background:#12645e;color:white}#extra p{text-align:center;color:#704300}.fork{grid-template-columns:repeat(auto-fit,minmax(155px,1fr));row-gap:12px}.fork button{overflow-wrap:anywhere}.fork:has(button:nth-child(5))::after,.fork:has(button:nth-child(5)) button::before{display:none}.fork:has(button:nth-child(5)){padding-top:25px}#tree:has(#general[hidden]) .fork:after,#tree:has(#general[hidden]) .fork button:before{display:none}#areas{max-width:100%}@media(max-width:760px){.fork{grid-template-columns:1fr 1fr}.fork button{min-width:0}#areasbar button{padding:6px 9px}} </style>
+<header><b>⬡ Atlas</b><span> / &nbsp; Research explorer</span><small id=total style="color:#bdd5d7"></small><button id=changes disabled>What’s Changed</button><button id=exporter>↓ Export connections</button></header>
+<nav><button id=back>← Back</button><button id=home>Reset</button><div id=search><input id=q placeholder="Search drugs, genes, proteins, pathways or IDs…" autocomplete=off><div id=hits></div></div><select id=areas aria-label="Explore diseases"></select></nav>
+<div id=areasbar></div><main><section><div id=crumb></div><div id=tree></div><div id=branches></div><div id=extra></div><p id=intro></p><input id=local placeholder="Filter records by name, identifier, or route"><div id=map></div><div class=row id=pager><button id=prev>‹</button><span id=count></span><button id=next>›</button></div></section><aside><div id=detail></div></aside></main><footer>ChEMBL 37 · Reactome 99 · Open Targets 26.09 · UniProt · Selected NIH, NHS and FDA records
+<details><summary>Coverage and interpretation</summary><p>December 2026 local snapshot. The 36 disease records use up to 500 top Open Targets associations per disease, except type 2 diabetes (10,206). Counts are not prevalence estimates. Disease papers are Europe PMC title matches linked to PubMed, not evidence for individual edges. Zero matches do not establish absence of treatments or trials. Other-drug links follow a gene to an encoded protein and a target containing it. The displayed route is one example. ChEMBL shows the highest recorded phase per parent drug and indication. Drug actions may concern another indication. Component links do not imply individual drug binding. Summaries are shortened database descriptions. Links require internet access.</p></details><details><summary>Browse all 36 disease profiles</summary><div style="display:flex;gap:14px;flex-wrap:wrap;margin:16px 0"><a href="coronary-artery-disease.html">Coronary artery disease</a> <a href="heart-failure.html">Heart failure</a> <a href="breast-cancer.html">Breast cancer</a> <a href="lung-cancer.html">Lung cancer</a> <a href="colorectal-cancer.html">Colorectal cancer</a> <a href="prostate-cancer.html">Prostate cancer</a> <a href="type-1-diabetes.html">Type 1 diabetes</a> <a href="alzheimer-s-disease.html">Alzheimer’s disease</a> <a href="cancer.html">Cancer</a> <a href="heart-disease.html">Heart disease</a> <a href="diabetes.html">Diabetes</a> <a href="type-2-diabetes.html">Type 2 diabetes</a> <a href="hypertension.html">Hypertension</a> <a href="blood-cancers.html">Blood cancers</a> <a href="leukemia.html">Leukemia</a> <a href="obesity.html">Obesity</a> <a href="metabolic-syndrome.html">Metabolic syndrome</a> <a href="parkinson-s-disease.html">Parkinson’s disease</a> <a href="amyotrophic-lateral-sclerosis-als.html">Amyotrophic lateral sclerosis (ALS)</a> <a href="asthma.html">Asthma</a> <a href="chronic-obstructive-pulmonary-disease-copd.html">Chronic obstructive pulmonary disease (COPD)</a> <a href="systemic-lupus-erythematosus.html">Systemic lupus erythematosus</a> <a href="rheumatoid-arthritis.html">Rheumatoid arthritis</a> <a href="chronic-kidney-disease.html">Chronic kidney disease</a> <a href="crohn-s-disease.html">Crohn’s disease</a> <a href="ulcerative-colitis.html">Ulcerative colitis</a> <a href="huntington-s-disease.html">Huntington’s disease</a> <a href="duchenne-muscular-dystrophy.html">Duchenne muscular dystrophy</a> <a href="major-depressive-disorder.html">Major depressive disorder</a> <a href="schizophrenia.html">Schizophrenia</a> <a href="pitt-hopkins-syndrome.html">Pitt-Hopkins syndrome</a> <a href="ngly1-deficiency.html">NGLY1 deficiency</a> <a href="kleefstra-syndrome.html">Kleefstra syndrome</a> <a href="bainbridge-ropers-syndrome.html">Bainbridge-Ropers syndrome</a> <a href="wiedemann-steiner-syndrome.html">Wiedemann-Steiner syndrome</a> <a href="multiple-myeloma.html">Multiple myeloma</a></div></details><p>Research use only. Summaries and associations adapted from <a href="https://platform.opentargets.org/">Open Targets</a>, <a href="https://www.uniprot.org/">UniProt</a>, <a href="https://reactome.org/">Reactome</a> and <a href="https://www.ebi.ac.uk/chembl/">ChEMBL</a>. See <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and <a href="https://creativecommons.org/licenses/by-sa/3.0/">ChEMBL CC BY-SA 3.0</a>. Verify each source before reuse.</p></footer>
+<script src="graph.js"></script><script>
+const [N,E,S,P,U,L,D]=atlasGraph,A={},$=id=>document.getElementById(id),colors={Drug:'#138478',Target:'#6655c7',Protein:'#297cc7',Gene:'#b87812',Pathway:'#ba5284',Disease:'#c34e36'}
+for(let [a,b,r] of E){(A[a]??=[]).push([b,r,true]);(A[b]??=[]).push([a,r,false])}
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),dot=t=>'<i class=dot style="--c:'+colors[t]+'"></i>'+t
+$('total').textContent=Nfmt(Object.keys(N).length)+' nodes   ·   '+Nfmt(E.length)+' relationships'
+function Nfmt(n){return n.toLocaleString('en-US')}
+window.legendText=Object.keys(colors).map(t=>'<span>'+dot(t)+'</span>').join('')
+let id,stack=[],page=0,links=[],start='category1'
+function go(i,save=true,state=null){
+ if(save&&id)remember()
+ trail=state?state.trail:['Disease','Category'].includes(N[i][0])||!id||$('q').value?[]:[...trail,id]
+ if(trail.includes(i))trail=trail.slice(0,trail.indexOf(i))
+ threshold=state?.threshold??threshold;branch=state?.branch||'';broad=state?.broad||false
+ id=i;page=0;$('q').value=$('local').value=$('hits').innerHTML='';$('back').disabled=!stack.length
+ let [t,l]=N[i],url={Drug:'https://www.ebi.ac.uk/chembl/explore/compound/',Target:'https://www.ebi.ac.uk/chembl/explore/target/',Protein:'https://www.uniprot.org/uniprotkb/',Gene:'https://platform.opentargets.org/target/',Pathway:'https://reactome.org/PathwayBrowser/#/',Disease:'https://platform.opentargets.org/disease/'}[t]
+ $('areas').value=t==='Disease'?i:''
+ document.querySelectorAll('#areasbar button').forEach((b,k)=>b.classList.toggle('active',categories[k]===i||groups[k].slice(1).some(j=>D[j]===i)))
+ let description=S[i]||'Function unavailable for this accession. Check the source record for details.'
+ let query=t==='Protein'?(L[i]||l).split(' (')[0]:l
+ let info={Disease:'Trial coverage is partial. Maximum phase is historical. Association scores do not establish causation.',Drug:'Maximum phase does not show current trial status or approval.',Pathway:'Protein membership does not establish a disease mechanism.',Gene:'Open Targets scores do not measure treatment effect.',Target:'Actions apply to the whole target, including complexes.',Protein:'Membership does not imply activation or inhibition.'}
+ let papers=(P[i]||[]).map(([p,title])=>'<a class=paper target=_blank rel=noopener href="https://pubmed.ncbi.nlm.nih.gov/'+p+'/">'+esc(title)+' ↗</a>').join('')
+ let source=U[i]&&!i.startsWith('R-')?'Source record':({Disease:'Open Targets',Gene:'Open Targets',Drug:'ChEMBL',Protein:'UniProt',Pathway:'Reactome',Target:'ChEMBL'})[t]
+ $('detail').innerHTML=t==='Category'?'<h2>'+esc(l)+'</h2><p>'+esc(S[i])+'</p><h3>All records</h3>'+groups[categories.indexOf(i)].slice(1).map(j=>'<button class=item data-i='+D[j]+'>'+esc(N[D[j]][1])+' →</button>').join(''):dot(t)+'<h2>'+esc(l)+'</h2><div id=meta>'+esc(i)+'</div><p>'+esc(description)+'</p>'+(i.startsWith('unknown')?'':'<a id=source target=_blank rel=noopener href="'+(U[i]||url+i)+'">'+source+' ↗</a>')+' &nbsp; <a target=_blank rel=noopener href="https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(query)+'">Search PubMed ↗</a>'+(papers?'<details '+(t==='Pathway'?'open':'')+'><summary>Related papers ('+P[i].length+')</summary>'+papers+'</details>':t==='Pathway'?'<p class=muted>No direct PubMed citation in this Reactome extract.</p>':'')+'<p class="note muted">'+info[t]+'</p>'
+ if(state){page=state.page;$('local').value=state.s} setup();if(t==='Disease')cross();paint();document.querySelector('aside').scrollTop=0;window.scrollTo(0,0)
+}
+function match(i,s){return (i+' '+N[i].join(' ')+' '+(L[i]||'')).toLowerCase().includes(s)}
+const types=['Drug','Target','Protein','Pathway','Gene','Disease'],plural={Drug:'Drugs',Target:'Targets',Protein:'Proteins',Pathway:'Pathways',Gene:'Genes',Disease:'Diseases'}
+let branch='',broad=false,pools={},trail=[]
+function snapshot(){return {id,branch,broad,page,threshold,s:$('local').value,trail:[...trail]}}
+function remember(){stack.push(snapshot());$('back').disabled=false}
+function setup(){
+ pools=Object.fromEntries(types.map(t=>[t,new Map()]))
+ const add=(i,path)=>{let m=pools[N[i][0]];if(!m.has(i))m.set(i,path)}
+ for(let [i,r,o] of A[id]||[])add(i,[[id,i,r,o]])
+ if(N[id][0]==='Category')return; if(N[id][0]!=='Disease'){
+  if(!branch)branch=types.find(t=>pools[t].size)||''
+  return
+ }
+ for(let [from,to] of [['Drug','Target'],['Gene','Protein'],['Target','Protein'],['Protein','Pathway']]){
+  for(let [k,path] of pools[from])for(let [i,r,o] of A[k]||[])if(o&&N[i][0]===to)add(i,[...path,[k,i,r,o]])
+ }
+}
+function parentOf(i){return (A[i]||[]).find(([k,r,o])=>r==='Selected subtype'&&!o)?.[0]}
+function treeButton(i){return '<button data-i="'+i+'">'+esc(N[i][1])+'</button>'}
+function paint(){
+ let category=N[id][0]==='Category';let disease=N[id][0]==='Disease',kids=category?A[id].map(x=>x[0]):[...pools.Disease.keys()].filter(i=>parentOf(i)===id),root=kids.length&&!broad
+ let crumbs=[...trail,id]
+ if(parentOf(crumbs[0]))crumbs.unshift(parentOf(crumbs[0]))
+ let group=groups.findIndex(g=>g.includes(D.indexOf(crumbs[0])));if(group>=0)crumbs.unshift(categories[group]); $('crumb').innerHTML=crumbs.map(treeButton).join(' › ')+(broad?' › General records':'')
+ $('tree').innerHTML=root?'<div class="hub">'+esc(N[id][1])+'</div><div class="fork" style="--num:'+kids.length+'">'+kids.map(i=>{
+ let a=A[i]||[],num=t=>a.filter(([k])=>N[k][0]===t).length
+ return '<button data-i="'+i+'"><b>'+esc(N[i][1])+'</b><small>'+num('Drug').toLocaleString()+' drugs · '+num('Gene').toLocaleString()+' genes</small><span>Explore →</span></button>'
+ }).join('')+'</div><button id="general">View general '+esc(N[id][1].toLowerCase())+' records separately →</button>':'<div class="hub">'+esc(N[id][1])+'</div>'
+ if(category)$('general').hidden=true; if(root)$('general').onclick=()=>{remember();broad=true;paint()}
+ let show=types.filter(t=>disease?t!=='Disease':pools[t].size)
+ $('branches').innerHTML=root?'':show.map(t=>'<button data-type="'+t+'" style="--c:'+colors[t]+'" class="'+(branch===t?'chosen':'')+'" '+(pools[t].size?'':'disabled')+'>'+dot(t).replace(new RegExp(t+'$'),plural[t])+'<b>'+pools[t].size.toLocaleString()+'</b></button>').join('')
+ $('branches').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(branch!==b.dataset.type){remember();branch=b.dataset.type;page=0;$('local').value='';paint()}})
+ $('branches').style.setProperty('--num',show.length);$('intro').textContent=root?'Choose a subtype. General records are kept separate.':!branch?'Choose a branch to explore its records.':disease&&['Target','Protein','Pathway'].includes(branch)?'Indirect connections · One example route per record. These links do not establish a disease mechanism.':'Direct connections · Arrows show the recorded direction.'
+ for(let i of ['local','pager','map'])$(i).hidden=!branch
+ connections(disease,root);if(category)$('intro').textContent='Choose a disease to explore available connections.'; $('exporter').disabled=!branch
+ render()
+}
+function render(){
+ links=[]
+ if(!branch)return
+ let s=$('local').value.toLowerCase().trim()
+ links=[...pools[branch]].filter(([i,path])=>!s||match(i,s)||(branch==='Shared'&&overlap.get(i).some(p=>match(p[0][1],s)))||path.some(([a,b,r])=>match(b,s)||r.toLowerCase().includes(s)))
+ let n=page*10
+ $('map').innerHTML=links.slice(n,n+10).map(([i,path])=>{
+ let addendum=''
+ if(branch==='Shared'){
+  let paths=overlap.get(i)
+  if(s)path=paths.find(p=>match(p[0][1],s))||path
+  addendum='<details><summary>'+paths.length+' shared genes</summary>'+paths.map(p=>treeButton(p[0][1])).join(' ')+'</details>'
+ }
+ let rel=path.map(([a,b,r,o],j)=>'<span>'+ (o?'→ ':'← ')+esc(r)+'</span> '+(j<path.length-1?treeButton(b):'')).join(' ')
+ return '<div class="record"><div>'+addendum+rel+'</div><button class="result" data-i="'+i+'" style="--c:'+(colors[branch]||colors[N[i][0]])+'"><b>'+esc(N[i][1])+'</b><small>'+esc(i)+'</small></button></div>'
+ }).join('')||'<p>No matching records</p>'
+ $('count').textContent=links.length?(n+1)+'–'+Math.min(n+10,links.length)+' of '+links.length.toLocaleString():'0 results'
+ $('prev').disabled=!page;$('next').disabled=n+10>=links.length
+}
+$('local').oninput=()=>{page=0;render()}
+$('exporter').onclick=()=>{
+ let a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(links.map(([i,path])=>({name:N[i][1],id:i,sharedGenes:branch==='Shared'?overlap.get(i).map(p=>({gene:p[0][1],left:p[0][2],right:p[1][2]})):undefined,route:path.map(([a,b,r,o])=>({source:o?a:b,target:o?b:a,relation:r}))})),null,2)],{type:'application/json'}))
+ a.download=id+'-'+branch+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()}
+$('home').onclick=()=>{stack=[];go(start,false)};$('back').onclick=()=>{let x=stack.pop();if(x)go(x.id,false,x)}
+const groups=[['Cardiovascular',9,0,1,12],['Oncology',8,2,3,4,5,13,14,35],['Metabolic',10,6,11,15,16],['Neurological',7,17,18],['Respiratory',19,20],['Autoimmune',21,22],['Renal',23],['Digestive',24,25],['Genetic & rare',26,27,30,31,32,33,34],['Mental health',28,29]]
+const categories=groups.map((g,k)=>'category'+k)
+for(let [k,[name,...keys]] of groups.entries()){
+ let c=categories[k]
+ N[c]=['Category',name];A[c]=keys.filter(j=>!parentOf(D[j])).map(j=>[D[j],'Browse',true])
+ S[c]='Explore '+keys.length+' disease records in this collection. Select a disease to see its available evidence. A zero means no match in this snapshot.'
+}
+colors.Category='#08675e'
+$('areas').innerHTML='<option value="">Browse all diseases</option>'+groups.map(([title,...keys])=>'<optgroup label="'+esc(title)+'">'+keys.map(k=>'<option value="'+D[k]+'">'+esc(N[D[k]][1])+'</option>').join('')+'</optgroup>').join('')
+$('areas').onchange=e=>{if(e.target.value)go(e.target.value)}
+$('areasbar').innerHTML=groups.map(([name,...keys],k)=>'<button data-i="'+categories[k]+'">'+esc(name)+' <small>'+keys.length+'</small></button>').join('')
+let threshold=0,overlap=new Map()
+function cross(){
+ pools.Shared=new Map();pools.Related=new Map()
+ overlap=new Map()
+ let score=r=>r.startsWith('Association ')?Number(r.slice(12)):0
+ let hits=new Map()
+ for(let [gene,path] of pools.Gene){
+  if(score(path[0][2])<threshold)continue
+  for(let [other,r,o] of A[gene]){
+   if(o&&other!==id&&N[other][0]==='Disease'&&score(r)>=threshold){
+    if(!hits.has(other))hits.set(other,[])
+    if(hits.get(other).at(-1)?.[0][1]!==gene)hits.get(other).push([...path,[gene,other,r,o]])
+   }
+  }
+ }
+ for(let [other,paths] of [...hits].sort((a,b)=>b[1].length-a[1].length)){pools.Shared.set(other,paths[0]);overlap.set(other,paths)}
+ for(let [u,path] of pools.Protein){
+  if(N[path[0][1]][0]!=='Gene')continue
+  for(let [t,r,o] of A[u]){
+   if(o||N[t][0]!=='Target')continue
+   let route=[...path,[u,t,r,o]]
+   if(!pools.Target.has(t))pools.Target.set(t,route)
+   if(score(path[0][2])<threshold)continue
+   for(let [drug,action,forward] of A[t]){
+    if(!forward&&N[drug][0]==='Drug'&&!pools.Drug.has(drug)&&!pools.Related.has(drug))pools.Related.set(drug,[...route,[t,drug,action,forward]])
+   }
+  }
+ }
+}
+function connections(disease,root){
+ $('extra').innerHTML=''
+ if(!disease||root)return
+ let zero=pools.Drug.size?'':'<p>No matched ChEMBL indication. See activity for recent registry matches.</p>'
+ $('extra').innerHTML=zero+'<div class="more">'+[['Shared','Diseases sharing a gene'],['Related','Other drugs linked via targets']].map(([key,title])=>'<button data-extra="'+key+'" class="'+(branch===key?'on':'')+'" '+(pools[key].size?'':'disabled')+'>'+title+' · '+pools[key].size.toLocaleString()+'</button>').join('')+'</div>'
+ $('extra').insertAdjacentHTML('beforeend','<div style="text-align:center"><label>Minimum Open Targets score for cross-links <select id=score>'+[0,0.05,0.1,0.2,0.4,0.6,0.8].map(n=>'<option value="'+n+'" '+(threshold===n?'selected':'')+'>'+(n||'All')+'</option>').join('')+'</select></label><p class=muted>Applied to both diseases for shared genes. Counts depend on coverage. A score is not a probability.</p></div>')
+ $('score').onchange=e=>{threshold=Number(e.target.value);cross();page=0;$('local').value='';paint()}
+ for(let b of $('extra').querySelectorAll('button'))b.onclick=()=>{remember();branch=b.dataset.extra;page=0;$('local').value='';paint()}
+ if(['Shared','Related'].includes(branch))$('intro').textContent='One example route per record. Shared biology does not demonstrate treatment benefit or readiness for a trial.'
+}
+
+document.onclick=e=>{let b=e.target.closest('[data-i]');if(b)go(b.dataset.i);if(e.target!==$('q'))$('hits').innerHTML=''}
+$('q').oninput=()=>{let s=$('q').value.trim().toLowerCase();if(!s)return $('hits').innerHTML=''
+ let ids=Object.keys(N).filter(i=>match(i,s)),rank=i=>[i,N[i][1]].some(a=>a.toLowerCase()===s)?0:N[i][1].toLowerCase().startsWith(s)?1:2
+ ids.sort((a,b)=>rank(a)-rank(b));$('hits').innerHTML=ids.slice(0,40).map(i=>'<button data-i="'+i+'">'+dot(N[i][0])+' · '+esc(N[i][1])+' <small>'+i+'</small></button>').join('')+(ids.length>40?'Showing 40 of '+ids.length+' · refine your search':ids.length?'':'No matches')}
+$('q').onkeydown=e=>{if(e.key==='Enter')$('hits').querySelector('button')?.click();if(e.key==='Escape')$('hits').innerHTML=''}
+go(D.includes(location.hash.slice(1))?location.hash.slice(1):start)
+</script>
+<style>
+#changes{margin-left:auto;background:#e0f6ed}#exporter{margin-left:0}#activity{width:min(1040px,96vw);height:90vh;border:0;border-radius:17px;padding:0;color:#183840;background:#f4f8f7}#activity::backdrop{background:#0c2535aa}#activity .head{padding:20px;background:#123941;color:white;display:flex;align-items:center;gap:14px}#activity .head button{color:#153f42;margin-left:auto}#activity h2{margin:0}#activity .body{padding:18px}#activity .tools{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}#activity select,#activity input{max-width:100%;min-width:0;flex:1 1 160px}#activity article{padding:16px;border-bottom:1px solid #dde7e5;background:white;overflow-wrap:anywhere}#activity h3{margin:6px 0;font-size:16px}#activity p{margin:6px 0}#activity .flag{color:#176e62;background:#def3ec;padding:8px;border-radius:5px}#activity .tools .on,#activity .on{background:#116559;color:white}#activity .metric{flex:1;text-align:left}#activity .metric b{display:block;font-size:22px}#activity details{font-size:13px;margin-top:13px}#openRelated{width:100%;margin-top:8px;color:#075c56}#activity .head small{color:#cfebe7}#activity #end{display:flex;align-items:center;justify-content:center;gap:14px;margin:12px}
+</style>
+<dialog id=activity><div class=head><div><h2>What’s Changed</h2><small id=stamp></small></div><button id=closeNews>Close ×</button></div>
+<div class=body><button id=recent>Recent records</button> <button id=delta>Changes since baseline</button>
+<div class=tools><select id=condition aria-label="Disease"></select><select id=provider aria-label="Source"></select><input id=keyword placeholder="Drug, sponsor, title or ID"></div>
+<div class=tools id=metrics></div><p id=explain></p>
+<details><summary id=health></summary><div id=coverage></div>
+<p>Daily local snapshot. Per disease, each refresh checks up to 60 recently updated interventional trials, 20 PubMed papers, 20 non-MED Europe PMC results, 15 recent FDA labels and matching human EMA records. Broad queries can include incidental mentions, future issue dates and overlapping publications. Europe PMC can include preprints. Sponsor, manufacturer and applicant roles differ. FDA label dates are not approval dates. Always check the linked record.</p>
+<p>WHO ICTRP · Automated access unavailable (HTTP 403). <a href="https://trialsearch.who.int/" target="_blank" rel="noopener">Visit WHO ↗</a></p></details>
+<div id=end><button id=older>‹</button><span id=range></span><button id=newer>›</button></div><div id=results></div></div></dialog>
+<script>
+(async()=>{
+const feed=await fetch('live.json',{cache:'no-cache'}).then(r=>r.json())
+document.getElementById('changes').disabled=false
+const el=i=>document.getElementById(i),fmt=s=>new Date(s).toLocaleString(),kinds=['All records','Trials','Drug updates','Publications']
+let changes=false,kind=0,n=0
+el('condition').innerHTML='<option value="">All 36 diseases</option>'+D.map((i,k)=>'<option value="'+k+'">'+esc(N[i][1])+'</option>').join('')
+el('provider').innerHTML='<option value="">All connected sources</option>'+feed.sources.map((s,j)=>'<option value="'+j+'">'+esc(s)+'</option>').join('')
+el('stamp').textContent='Baseline '+fmt(feed.start)+'  ·  Last check started '+fmt(feed.now)
+function render(){
+ const d=el('condition').value,p=el('provider').value,q=el('keyword').value.trim().toLowerCase()
+ const subset=(changes?feed.events:feed.rows).filter(r=>(!d||r.ds.includes(+d))&&(!p||r.src===+p)&&(!q||[r.key,r.title,...Object.values(r.fields)].join(' ').toLowerCase().includes(q)))
+ const group=r=>[1,3,3,2,2][r.src],rows=subset.filter(r=>!kind||group(r)===kind)
+ el('metrics').innerHTML=kinds.map((t,i)=>'<button class="metric '+(i===kind?'on':'')+'"><b>'+subset.filter(r=>!i||group(r)===i).length.toLocaleString()+'</b>'+t+'</button>').join('')
+ Array.from(el('metrics').children).forEach((b,i)=>b.onclick=()=>{kind=i;n=0;render()})
+ el('recent').className=changes?'':'on';el('delta').className=changes?'on':''
+ el('explain').textContent=changes?'90-day history. First seen means a record entered the monitored results. It may predate the baseline.':'Recent matches by source date. These include the initial baseline. Drug updates cover FDA labels and EMA medicine records.'
+ let count=0
+ el('coverage').innerHTML=feed.sources.map((s,j)=>{
+ let list=D.map((_,i)=>i).filter(i=>!d||i===+d),bad=list.filter(i=>feed.checks[j+'_'+i]!==feed.now)
+ if(!bad.length)count++
+ return '<p>'+s+' · '+(list.length-bad.length)+'/'+list.length+' checks succeeded '+bad.map(i=>esc(N[D[i]][1])+' last checked '+(feed.checks[j+'_'+i]?fmt(feed.checks[j+'_'+i]):'never')).join(', ')+'</p>'}).join('')
+ el('health').textContent=count+' of 6 sources fully refreshed · Coverage and limitations'
+ el('range').textContent=rows.length?(n+1)+'–'+Math.min(n+15,rows.length)+' of '+rows.length:'0 records'
+ el('older').disabled=n===0;el('newer').disabled=n+15>=rows.length
+ el('results').innerHTML=rows.slice(n,n+15).map(r=>{
+ let field=Object.entries(r.fields).map(([a,b])=>'<strong>'+esc(a.replaceAll('_',' '))+'</strong> '+esc(b)).join(' · ')
+ let link=/^https:\/\//.test(r.url)?esc(r.url):'#'
+ return '<article><small>'+esc(feed.sources[r.src])+' · '+['Trial','Paper','Publication','Label','Medicine'][r.src]+' · '+esc(r.date)+' · '+esc(r.key)+'</small><h3><a target="_blank" rel="noopener" href="'+link+'">'+esc(r.title)+' ↗</a></h3>'+(r.change?'<p class=flag>'+fmt(r.at)+' · '+esc(r.change)+'</p>':'')+'<p>'+field+'</p><small>'+r.ds.map(i=>esc(N[D[i]][1])).join(' · ')+'</small></article>'
+ }).join('')||'<p class=note>'+(changes?'No changes recorded for this selection yet.':'No matching records in the monitored window. This does not establish absence of trials or treatments.')+'</p>'
+}
+function show(d='',q=''){n=kind=0;changes=false;el('condition').value=d;el('keyword').value=q;el('provider').value='';render();el('activity').showModal();el('activity').scrollTop=0}
+el('changes').onclick=()=>show()
+el('closeNews').onclick=()=>el('activity').close()
+el('older').onclick=()=>{n-=15;render()};el('newer').onclick=()=>{n+=15;render()}
+el('recent').onclick=()=>{changes=false;n=0;render()};el('delta').onclick=()=>{changes=true;n=0;render()}
+for(let i of ['condition','keyword','provider'])el(i).oninput=()=>{n=kind=0;render()}
+function attach(){
+ if(!['Disease','Drug'].includes(N[id][0])||el('openRelated'))return
+ let b=document.createElement('button');b.id='openRelated';b.textContent='View research activity →'
+ b.onclick=()=>D.includes(id)?show(D.indexOf(id)):show('',N[id][1])
+ el('detail').prepend(b)
+}
+new MutationObserver(attach).observe(el('detail'),{childList:true});attach()
+})().catch(()=>{document.getElementById('changes').textContent='Feed unavailable · reload'})
+</script>
+</html>

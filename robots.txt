@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vikhyat-2001.github.io/research-atlas/sitemap.xml
